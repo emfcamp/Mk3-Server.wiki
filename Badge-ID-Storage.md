@@ -4,7 +4,7 @@ There is now an endpoint to store the Badge ID in the database table. This can b
 /api/admin/badge/add?key=access_key
 ```
 
-And takes the following json:
+And takes the following json as a POST request:
 
 ```
 { "badge_id" : "banana", "secret" : "monkey" }
